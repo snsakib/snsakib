@@ -25,6 +25,10 @@ I have developed **25+ projects** for **15+ clients**. Here are a few notable on
 <a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/projects/yapit-crypto-wallet.webp" width="49%" alt="Yapit Crypto Wallet: Users can manage, swap, and earn crypto tokens through the platform. Built with Next.js 16, Node.js, Laravel 12."></a>
 </p>
 
+## 🤝 My Clients
+
+<img src="./assets/img/clients.svg" alt="My clients: Polar Ice Cream, Robi Axiata Limited, The World Bank, Commonwealth of Learning, Green Climate Fund, Educative, Deed Poll Department, SME Foundation and Palli Karma-Sahayak Foundation." width="100%">
+
 ## 🤖 How I Work with AI
 
 AI is a big part of my workflow now. I usually use models with **stronger reasoning capabilities** for planning and reviewing code. I use the **faster & lighter models** to implement the plan.
