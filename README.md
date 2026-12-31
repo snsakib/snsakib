@@ -73,25 +73,25 @@ I work with different tech stacks for clients around the world.
 
 <h2 id="experience" align="center"><img src="./assets/img/headings/experience.svg" height="36" alt="Experiences"></h2>
 
-<p align="center"><img src="./assets/img/experience.svg" alt="Software Engineer at Kaz Software Ltd, Mar 2020 – Present, full-time, remote, Dhaka, Bangladesh: blockchain and full-stack web development. Software Engineer from Mar 2023; Associate Software Engineer Mar 2020 – Mar 2023. Course Instructor at Educative.io, Jan 2023 – Present, contract, remote, Bellevue, WA, USA: courses on Blockchain and Angular. Junior Software Engineer at KnockTech BD, Nov 2019 – Feb 2020, full-time, on-site, Dhaka, Bangladesh: frontend development." width="100%"></p>
+<p align="center"><a href="https://www.snsakib.com/#home-experiences"><img src="./assets/img/experience.svg" alt="Software Engineer at Kaz Software Ltd, Mar 2020 – Present, full-time, remote, Dhaka, Bangladesh: blockchain and full-stack web development. Software Engineer from Mar 2023; Associate Software Engineer Mar 2020 – Mar 2023. Course Instructor at Educative.io, Jan 2023 – Present, contract, remote, Bellevue, WA, USA: courses on Blockchain and Angular. Junior Software Engineer at KnockTech BD, Nov 2019 – Feb 2020, full-time, on-site, Dhaka, Bangladesh: frontend development." width="100%"></a></p>
 
 <h2 align="center" id="skills"><img src="./assets/img/headings/skills.svg" height="36" alt="Skills"></h2>
 
 <p align="center">
-<img src="./assets/img/stack/frontend.svg" width="275" alt="Frontend: Angular, React, Vue, JavaScript, TypeScript">
-<img src="./assets/img/stack/backend.svg" width="275" alt="Backend: Next.js, Nuxt.js, Nest.js, Node.js, Express.js, PHP, Laravel, WordPress, Python, Django, Flask, FastAPI, Swagger">
-<img src="./assets/img/stack/database.svg" width="275" alt="Database: MySQL, PostgreSQL, SQLite, MongoDB, GraphQL, Firebase, Supabase">
-<img src="./assets/img/stack/testing.svg" width="275" alt="Testing: Jest, Vitest, Playwright, Cypress">
-<img src="./assets/img/stack/others.svg" width="275" alt="Others: Docker, Kubernetes, Redis, ElasticSearch, Apache, Nginx, Progressive Web App (PWA), Git, GitHub">
-<img src="./assets/img/stack/mobile.svg" width="275" alt="Mobile: React Native, Flutter, Android, iOS">
-<img src="./assets/img/stack/blockchain.svg" width="833" alt="Blockchain: Solidity, Hardhat, Truffle, ethers.js, web3.js, Chainlink, OpenZeppelin, Ethereum, BNB Chain, Remix IDE">
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/frontend.svg" width="275" alt="Frontend: Angular, React, Vue, JavaScript, TypeScript"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/backend.svg" width="275" alt="Backend: Next.js, Nuxt.js, Nest.js, Node.js, Express.js, PHP, Laravel, WordPress, Python, Django, Flask, FastAPI, Swagger"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/database.svg" width="275" alt="Database: MySQL, PostgreSQL, SQLite, MongoDB, GraphQL, Firebase, Supabase"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/testing.svg" width="275" alt="Testing: Jest, Vitest, Playwright, Cypress"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/others.svg" width="275" alt="Others: Docker, Kubernetes, Redis, ElasticSearch, Apache, Nginx, Progressive Web App (PWA), Git, GitHub"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/mobile.svg" width="275" alt="Mobile: React Native, Flutter, Android, iOS"></a>
+<a href="https://www.snsakib.com/#home-skills"><img src="./assets/img/stack/blockchain.svg" width="833" alt="Blockchain: Solidity, Hardhat, Truffle, ethers.js, web3.js, Chainlink, OpenZeppelin, Ethereum, BNB Chain, Remix IDE"></a>
 </p>
 
 <h2 align="center" id="ai"><img src="./assets/img/headings/ai.svg" height="36" alt="How I Work With AI"></h2>
 
 <p align="center">AI is a big part of my workflow now. I usually use models with <b>stronger reasoning capabilities</b> for planning and reviewing code. I use the <b>faster &amp; lighter models</b> to implement the plan.</p>
 
-<p align="center"><img src="./assets/img/ai-workflow.svg" alt="A loop run once per feature: a stronger reasoning model plans, a faster and lighter model implements, then a stronger reasoning model and I review." width="100%"></p>
+<p align="center"><picture><img src="./assets/img/ai-workflow.svg" alt="A loop run once per feature: a stronger reasoning model plans, a faster and lighter model implements, then a stronger reasoning model and I review." width="100%"></picture></p>
 
 <h2 align="center" id="learning"><img src="./assets/img/headings/learning.svg" height="36" alt="What I Am Learning"></h2>
 
@@ -99,7 +99,7 @@ I work with different tech stacks for clients around the world.
 
 <p align="center">My goal is to bring these disciplines together to build smarter and more secure software solutions.</p>
 
-<p align="center"><img src="./assets/img/learning.svg" alt="AI and machine learning, data science, and cybersecurity converging into smarter, more secure software." width="100%"></p>
+<p align="center"><picture><img src="./assets/img/learning.svg" alt="AI and machine learning, data science, and cybersecurity converging into smarter, more secure software." width="100%"></picture></p>
 
 
 <h2 align="center" id="contact"><img src="./assets/img/headings/contact.svg" height="36" alt="Contact"></h2>
