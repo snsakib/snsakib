@@ -12,36 +12,34 @@ I work with different tech stacks for clients around the world.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/world-bank-sme-foundation"><img src="./assets/img/projects/world-bank-sme-foundation.webp" width="100%" alt="Screenshot of World Bank &amp; SME Foundation"></a>
 <h3><a href="https://www.snsakib.com/projects/world-bank-sme-foundation">World Bank &amp; SME Foundation</a></h3>
 <p>A marketplace connecting female entrepreneurs in Bangladesh with global consumers.</p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/robi-shop"><img src="./assets/img/projects/robi-shop.webp" width="100%" alt="Screenshot of Robi Shop"></a>
 <h3><a href="https://www.snsakib.com/projects/robi-shop">Robi Shop</a></h3>
 <p>An e-commerce platform for Robi Axiata Limited.</p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/polar"><img src="./assets/img/projects/polar.webp" width="100%" alt="Screenshot of Polar Ice Cream"></a>
 <h3><a href="https://www.snsakib.com/projects/polar">Polar Ice Cream</a></h3>
 <p>An e-commerce platform for Polar Ice Cream.</p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/gcf-pksf"><img src="./assets/img/projects/gcf-pksf.webp" width="100%" alt="Screenshot of Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF)"></a>
 <h3><a href="https://www.snsakib.com/projects/gcf-pksf">Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF)</a></h3>
 <p>A project management platform for efficient climate adaptation planning.</p>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/yapit"><img src="./assets/img/projects/yapit.webp" width="100%" alt="Screenshot of Yapit"></a>
 <h3><a href="https://www.snsakib.com/projects/yapit">Yapit</a></h3>
 <p>A unified platform where social networking, e-commerce, crypto, and earnings come together.</p>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/projects/yapit-crypto-wallet.webp" width="100%" alt="Screenshot of Yapit Crypto Wallet"></a>
 <h3><a href="https://www.snsakib.com/projects/yapit-crypto-wallet">Yapit Crypto Wallet</a></h3>
 <p>Users can manage, swap, and earn crypto tokens through the platform.</p>
