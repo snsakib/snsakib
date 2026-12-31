@@ -80,6 +80,51 @@ My goal is to bring these disciplines together to build smarter and more secure 
 <a href="https://educat.tv/3HcT7Gu"><img src="./assets/img/courses/nft-marketplace-smart-contract.webp" width="32%" alt="Develop Smart Contract for NFT Marketplace" title="Develop Smart Contract for NFT Marketplace"></a>
 </p>
 
+## 💼 My Experiences
+
+<table>
+<tr>
+<td width="26%" valign="top">
+<p><b>Mar 2020 – Present</b></p>
+<p><sub>Full-time · Remote<br>Dhaka, Bangladesh</sub></p>
+</td>
+<td width="74%" valign="top">
+<h3>Software Engineer</h3>
+<p><b>Kaz Software Ltd</b></p>
+<p>Blockchain and Full-Stack Web Developer</p>
+<blockquote>
+<p><b>Software Engineer</b><br><sub>Mar 2023 – Present</sub></p>
+<p><b>Associate Software Engineer</b><br><sub>Mar 2020 – Mar 2023</sub></p>
+</blockquote>
+<p><sub><code>Blockchain</code> <code>Solidity</code> <code>Node.js</code> <code>Next.js</code> <code>Nuxt.js</code> <code>TypeScript</code> <code>Laravel</code> <code>MySQL</code></sub></p>
+</td>
+</tr>
+<tr>
+<td width="26%" valign="top">
+<p><b>Jan 2023 – Present</b></p>
+<p><sub>Contract · Remote<br>Bellevue, WA, USA</sub></p>
+</td>
+<td width="74%" valign="top">
+<h3>Course Instructor</h3>
+<p><b>Educative.io</b></p>
+<p>Blockchain and Angular course instructor</p>
+<p><sub><code>Blockchain</code> <code>Ethereum</code> <code>Solidity</code> <code>Next.js</code> <code>Angular</code></sub></p>
+</td>
+</tr>
+<tr>
+<td width="26%" valign="top">
+<p><b>Nov 2019 – Feb 2020</b></p>
+<p><sub>Full-time · On-site<br>Dhaka, Bangladesh</sub></p>
+</td>
+<td width="74%" valign="top">
+<h3>Junior Software Engineer</h3>
+<p><b>KnockTech BD</b></p>
+<p>Frontend Developer</p>
+<p><sub><code>React.js</code> <code>TypeScript</code></sub></p>
+</td>
+</tr>
+</table>
+
 ## 📬 Let's Talk
 
 Whether you're hiring or have a project in mind, feel free to drop me a message at **[hello@snsakib.com](mailto:hello@snsakib.com)**.
