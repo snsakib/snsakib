@@ -1,4 +1,4 @@
-<a href="https://snsakib.com"><img src="./assets/img/banner.png" alt="SN Sakib. AI, Blockchain, Web, Mobile. 7+ years of experience, 15+ clients, 25+ projects." width="100%"></a>
+<a href="https://snsakib.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/img/banner-still.webp"><img src="./assets/img/banner-animated.webp" alt="Hi, I'm S N Sakib. Helping businesses with Web Development, Mobile Apps, AI and Blockchain solutions." width="100%"></picture></a>
 
 <p align="center">
 I'm a software engineer with <b>7+ years of experience</b>. I develop software applications across
