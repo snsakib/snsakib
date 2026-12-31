@@ -65,48 +65,23 @@ I work with different tech stacks for clients around the world.
 
 <h2 id="experience" align="center"><img src="./assets/img/headings/experience.svg" height="36" alt="Experiences"></h2>
 
-<table>
-<tr>
-<td width="210" valign="top">
-<p><b>Mar 2020 – Present</b></p>
-<p><sub>Full-time · Remote<br>Dhaka, Bangladesh</sub></p>
-</td>
-<td width="636" valign="top">
-<h3>Software Engineer</h3>
-<p><b>Kaz Software Ltd</b></p>
-<p>Blockchain and Full-Stack Web Developer</p>
-<blockquote>
-<p><b>Software Engineer</b><br><sub>Mar 2023 – Present</sub></p>
-<p><b>Associate Software Engineer</b><br><sub>Mar 2020 – Mar 2023</sub></p>
-</blockquote>
-<p><sub><code>Blockchain</code> <code>Solidity</code> <code>Node.js</code> <code>Next.js</code> <code>Nuxt.js</code> <code>TypeScript</code> <code>Laravel</code> <code>MySQL</code></sub></p>
-</td>
-</tr>
-<tr>
-<td width="210" valign="top">
-<p><b>Jan 2023 – Present</b></p>
-<p><sub>Contract · Remote<br>Bellevue, WA, USA</sub></p>
-</td>
-<td width="636" valign="top">
-<h3>Course Instructor</h3>
-<p><b>Educative.io</b></p>
-<p>Blockchain and Angular course instructor</p>
-<p><sub><code>Blockchain</code> <code>Ethereum</code> <code>Solidity</code> <code>Next.js</code> <code>Angular</code></sub></p>
-</td>
-</tr>
-<tr>
-<td width="210" valign="top">
-<p><b>Nov 2019 – Feb 2020</b></p>
-<p><sub>Full-time · On-site<br>Dhaka, Bangladesh</sub></p>
-</td>
-<td width="636" valign="top">
-<h3>Junior Software Engineer</h3>
-<p><b>KnockTech BD</b></p>
-<p>Frontend Developer</p>
-<p><sub><code>React.js</code> <code>TypeScript</code></sub></p>
-</td>
-</tr>
-</table>
+<h3>Software Engineer · Kaz Software Ltd</h3>
+<p>Mar 2020 – Present · Full-time · Remote · Dhaka, Bangladesh</p>
+<p>Blockchain and full-stack web development.</p>
+<ul>
+<li><b>Software Engineer</b> · Mar 2023 – Present</li>
+<li><b>Associate Software Engineer</b> · Mar 2020 – Mar 2023</li>
+</ul>
+<br>
+
+<h3>Course Instructor · Educative.io</h3>
+<p>Jan 2023 – Present · Contract · Remote · Bellevue, WA, USA</p>
+<p>Teaching courses on Blockchain and Angular.</p>
+<br>
+
+<h3>Junior Software Engineer · KnockTech BD</h3>
+<p>Nov 2019 – Feb 2020 · Full-time · On-site · Dhaka, Bangladesh</p>
+<p>Frontend development.</p>
 
 <h2 id="stack"><img src="./assets/img/headings/stack.svg" height="36" alt="Tech Stack"></h2>
 
