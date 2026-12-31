@@ -74,9 +74,11 @@ My goal is to bring these disciplines together to build smarter and more secure 
 
 ## 🎓 Courses I've Created
 
-- [Mastering State Management with Angular and NgRx](https://www.educative.io/courses/mastering-state-management-with-angular-and-ngrx)
-- [Develop Smart Contract for NFT Marketplace](https://educat.tv/3HcT7Gu)
-- [Build an NFT Marketplace dApp](https://www.educative.io/projects/build-an-nft-marketplace-decentralized-application-dapp)
+<p align="center">
+<a href="https://www.educative.io/projects/build-an-nft-marketplace-decentralized-application-dapp"><img src="./assets/img/courses/nft-marketplace-dapp.webp" width="32%" alt="Build an NFT Marketplace dApp" title="Build an NFT Marketplace dApp"></a>
+<a href="https://www.educative.io/courses/mastering-state-management-with-angular-and-ngrx"><img src="./assets/img/courses/angular-ngrx.webp" width="32%" alt="Mastering State Management with Angular &amp; Ngrx" title="Mastering State Management with Angular &amp; Ngrx"></a>
+<a href="https://educat.tv/3HcT7Gu"><img src="./assets/img/courses/nft-marketplace-smart-contract.webp" width="32%" alt="Develop Smart Contract for NFT Marketplace" title="Develop Smart Contract for NFT Marketplace"></a>
+</p>
 
 ## 📬 Let's Talk
 
