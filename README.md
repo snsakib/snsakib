@@ -52,12 +52,12 @@ I work with different tech stacks for clients around the world.
 <h2 id="clients" align="center"><img src="./assets/img/headings/clients.svg" height="36" alt="Clients"></h2>
 
 <p align="center">
-<a href="https://polarbd.com/"><img src="./assets/img/clients/polar.svg" width="275" alt="Polar Ice Cream" title="Polar Ice Cream"></a>
-<a href="https://www.robi.com.bd/"><img src="./assets/img/clients/robi.svg" width="275" alt="Robi Axiata Limited" title="Robi Axiata Limited"></a>
 <a href="https://www.worldbank.org/"><img src="./assets/img/clients/world-bank.svg" width="275" alt="The World Bank" title="The World Bank"></a>
 <a href="https://col.org"><img src="./assets/img/clients/col.svg" width="275" alt="Commonwealth of Learning" title="Commonwealth of Learning"></a>
 <a href="https://www.greenclimate.fund/"><img src="./assets/img/clients/gcf.svg" width="275" alt="Green Climate Fund" title="Green Climate Fund"></a>
 <a href="https://educative.io/"><img src="./assets/img/clients/educative.svg" width="275" alt="Educative" title="Educative"></a>
+<a href="https://polarbd.com/"><img src="./assets/img/clients/polar.svg" width="275" alt="Polar Ice Cream" title="Polar Ice Cream"></a>
+<a href="https://www.robi.com.bd/"><img src="./assets/img/clients/robi.svg" width="275" alt="Robi Axiata Limited" title="Robi Axiata Limited"></a>
 <a href="https://deedpolldepartment.co.uk/"><img src="./assets/img/clients/dpd.svg" width="275" alt="Deed Poll Department" title="Deed Poll Department"></a>
 <a href="https://wsmesuppliersplatform.smef.gov.bd/"><img src="./assets/img/clients/smef.svg" width="275" alt="SME Foundation" title="SME Foundation"></a>
 <a href="https://pksf.org.bd/"><img src="./assets/img/clients/pksf.svg" width="275" alt="Palli Karma-Sahayak Foundation" title="Palli Karma-Sahayak Foundation"></a>
