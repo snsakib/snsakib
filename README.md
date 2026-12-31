@@ -65,23 +65,7 @@ I work with different tech stacks for clients around the world.
 
 <h2 id="experience" align="center"><img src="./assets/img/headings/experience.svg" height="36" alt="Experiences"></h2>
 
-<h3>Software Engineer · Kaz Software Ltd</h3>
-<p>Mar 2020 – Present · Full-time · Remote · Dhaka, Bangladesh</p>
-<p>Blockchain and full-stack web development.</p>
-<ul>
-<li><b>Software Engineer</b> · Mar 2023 – Present</li>
-<li><b>Associate Software Engineer</b> · Mar 2020 – Mar 2023</li>
-</ul>
-<br>
-
-<h3>Course Instructor · Educative.io</h3>
-<p>Jan 2023 – Present · Contract · Remote · Bellevue, WA, USA</p>
-<p>Teaching courses on Blockchain and Angular.</p>
-<br>
-
-<h3>Junior Software Engineer · KnockTech BD</h3>
-<p>Nov 2019 – Feb 2020 · Full-time · On-site · Dhaka, Bangladesh</p>
-<p>Frontend development.</p>
+<p><img src="./assets/img/experience.svg" alt="Software Engineer at Kaz Software Ltd, Mar 2020 – Present, full-time, remote, Dhaka, Bangladesh: blockchain and full-stack web development. Software Engineer from Mar 2023; Associate Software Engineer Mar 2020 – Mar 2023. Course Instructor at Educative.io, Jan 2023 – Present, contract, remote, Bellevue, WA, USA: courses on Blockchain and Angular. Junior Software Engineer at KnockTech BD, Nov 2019 – Feb 2020, full-time, on-site, Dhaka, Bangladesh: frontend development." width="100%"></p>
 
 <h2 id="stack"><img src="./assets/img/headings/stack.svg" height="36" alt="Tech Stack"></h2>
 
