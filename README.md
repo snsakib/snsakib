@@ -93,15 +93,14 @@ I work with different tech stacks for clients around the world.
 
 <p align="center"><img src="./assets/img/ai-workflow.svg" alt="A loop run once per feature: a stronger reasoning model plans, a faster and lighter model implements, then a stronger reasoning model and I review." width="100%"></p>
 
-<p align="center">I do not build everything in one go. I build <b>one feature at a time</b>, so that I can review the code properly.</p>
-
 <h2 align="center" id="learning"><img src="./assets/img/headings/learning.svg" height="36" alt="What I Am Learning"></h2>
 
-<p align="center">Currently, I am exploring <b>AI and Machine Learning</b>, focusing on LLMs, RAG, AI agents, model fine-tuning, and generative AI. Alongside that, I am learning <b>Data Science</b> to better understand and work with data, and <b>Cybersecurity</b> to build more secure and resilient AI-powered applications.</p>
+<p align="center">Currently, I am learning <b>AI and Machine Learning</b>, focusing on LLMs, RAG, AI agents, model fine-tuning, and generative AI. Alongside that, I am exploring <b>Data Science</b> to better understand and work with data, and <b>Cybersecurity</b> to build more secure and resilient AI-powered applications.</p>
+
+<p align="center">My goal is to bring these disciplines together to build smarter and more secure software solutions.</p>
 
 <p align="center"><img src="./assets/img/learning.svg" alt="AI and machine learning, data science, and cybersecurity converging into smarter, more secure software." width="100%"></p>
 
-<p align="center">My goal is to bring these disciplines together to build smarter and more secure software solutions.</p>
 
 <h2 align="center" id="contact"><img src="./assets/img/headings/contact.svg" height="36" alt="Contact"></h2>
 
