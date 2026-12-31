@@ -47,9 +47,9 @@ I work with different tech stacks for clients around the world.
 </tr>
 </table>
 
-<p align="center"><a href="https://www.snsakib.com/projects"><b>View all projects →</b></a></p>
+<p align="center"><a href="https://www.snsakib.com/projects"><b>View All Projects →</b></a></p>
 
-<h2 id="clients"><img src="./assets/img/headings/clients.svg" height="36" alt="Clients"></h2>
+<h2 id="clients" align="center"><img src="./assets/img/headings/clients.svg" height="36" alt="Clients"></h2>
 
 <p align="center">
 <a href="https://polarbd.com/"><img src="./assets/img/clients/polar.svg" width="275" alt="Polar Ice Cream" title="Polar Ice Cream"></a>
@@ -63,7 +63,7 @@ I work with different tech stacks for clients around the world.
 <a href="https://pksf.org.bd/"><img src="./assets/img/clients/pksf.svg" width="275" alt="Palli Karma-Sahayak Foundation" title="Palli Karma-Sahayak Foundation"></a>
 </p>
 
-<h2 id="experience"><img src="./assets/img/headings/experience.svg" height="36" alt="Experience"></h2>
+<h2 id="experience" align="center"><img src="./assets/img/headings/experience.svg" height="36" alt="Experiences"></h2>
 
 <table>
 <tr>
