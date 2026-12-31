@@ -1,27 +1,59 @@
 <a href="https://snsakib.com"><img src="./assets/img/banner.png" alt="SN Sakib. AI, Blockchain, Web, Mobile. 7+ years of experience, 15+ clients, 25+ projects." width="100%"></a>
 
-<h1 align="center">Hi, I'm Sakib 👋</h1>
-
 <p align="center">
 I'm a software engineer with <b>7+ years of experience</b>. I develop software applications across
-<b>web development</b>, <b>mobile application development</b>, <b>AI</b> and <b>blockchain</b> technologies.
+<b>Web Development</b>, <b>Mobile Application Development</b>, <b>AI</b> and <b>Blockchain</b> technologies.
 I work with different tech stacks for clients around the world.
 </p>
 
-<p align="center"><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#clients">Clients</a> &nbsp;·&nbsp; <a href="#experience">Experience</a> &nbsp;·&nbsp; <a href="#stack">Tech Stack</a> &nbsp;·&nbsp; <a href="#courses">Courses</a> &nbsp;·&nbsp; <a href="#contact">Contact</a></p>
+<h2 id="projects" align="center"><img src="./assets/img/headings/projects.svg" height="36" alt="Projects"></h2>
 
-<h2 id="projects"><img src="./assets/img/headings/projects.svg" height="36" alt="Projects"></h2>
+<p align="center">I have developed <b>25+ projects</b> for <b>15+ clients</b>. Here are a few notable ones:</p>
 
-<p>I have developed <b>25+ projects</b> for <b>15+ clients</b>. Here are a few notable ones:</p>
-
-<p align="center">
-<a href="https://www.snsakib.com/projects/world-bank-sme-foundation"><img src="./assets/img/projects/world-bank-sme-foundation.webp" width="275" alt="World Bank &amp; SME Foundation: A marketplace connecting female entrepreneurs in Bangladesh with global consumers. Built with Laravel 8, Vue 2, MySQL."></a>
-<a href="https://www.snsakib.com/projects/robi-shop"><img src="./assets/img/projects/robi-shop.webp" width="275" alt="Robi Shop: An e-commerce platform for Robi Axiata Limited. Built with Node.js, Vue 2, MySQL."></a>
-<a href="https://www.snsakib.com/projects/polar"><img src="./assets/img/projects/polar.webp" width="275" alt="Polar Ice Cream: An e-commerce platform for Polar Ice Cream. Built with WordPress, WooCommerce."></a>
-<a href="https://www.snsakib.com/projects/gcf-pksf"><img src="./assets/img/projects/gcf-pksf.webp" width="275" alt="Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF): A project management platform for efficient climate adaptation planning. Built with Laravel 9, MySQL."></a>
-<a href="https://www.snsakib.com/projects/yapit"><img src="./assets/img/projects/yapit.webp" width="275" alt="Yapit: A unified platform where social networking, e-commerce, crypto, and earnings come together. Built with Nuxt 3, Solidity, Laravel 10."></a>
-<a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/projects/yapit-crypto-wallet.webp" width="275" alt="Yapit Crypto Wallet: Users can manage, swap, and earn crypto tokens through the platform. Built with Next.js 16, Node.js, Laravel 12."></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/world-bank-sme-foundation"><img src="./assets/img/projects/world-bank-sme-foundation.webp" width="100%" alt="Screenshot of World Bank &amp; SME Foundation"></a>
+<h3><a href="https://www.snsakib.com/projects/world-bank-sme-foundation">World Bank &amp; SME Foundation</a></h3>
+<p>A marketplace connecting female entrepreneurs in Bangladesh with global consumers.</p>
+<p><a href="https://www.snsakib.com/projects/world-bank-sme-foundation"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/robi-shop"><img src="./assets/img/projects/robi-shop.webp" width="100%" alt="Screenshot of Robi Shop"></a>
+<h3><a href="https://www.snsakib.com/projects/robi-shop">Robi Shop</a></h3>
+<p>An e-commerce platform for Robi Axiata Limited.</p>
+<p><a href="https://www.snsakib.com/projects/robi-shop"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/polar"><img src="./assets/img/projects/polar.webp" width="100%" alt="Screenshot of Polar Ice Cream"></a>
+<h3><a href="https://www.snsakib.com/projects/polar">Polar Ice Cream</a></h3>
+<p>An e-commerce platform for Polar Ice Cream.</p>
+<p><a href="https://www.snsakib.com/projects/polar"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/gcf-pksf"><img src="./assets/img/projects/gcf-pksf.webp" width="100%" alt="Screenshot of Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF)"></a>
+<h3><a href="https://www.snsakib.com/projects/gcf-pksf">Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF)</a></h3>
+<p>A project management platform for efficient climate adaptation planning.</p>
+<p><a href="https://www.snsakib.com/projects/gcf-pksf"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/yapit"><img src="./assets/img/projects/yapit.webp" width="100%" alt="Screenshot of Yapit"></a>
+<h3><a href="https://www.snsakib.com/projects/yapit">Yapit</a></h3>
+<p>A unified platform where social networking, e-commerce, crypto, and earnings come together.</p>
+<p><a href="https://www.snsakib.com/projects/yapit"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/projects/yapit-crypto-wallet.webp" width="100%" alt="Screenshot of Yapit Crypto Wallet"></a>
+<h3><a href="https://www.snsakib.com/projects/yapit-crypto-wallet">Yapit Crypto Wallet</a></h3>
+<p>Users can manage, swap, and earn crypto tokens through the platform.</p>
+<p><a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/icons/view-details.svg" height="36" alt="View Details"></a></p>
+</td>
+</tr>
+</table>
 
 <p align="center"><a href="https://www.snsakib.com/projects"><b>View all projects →</b></a></p>
 
