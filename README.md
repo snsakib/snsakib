@@ -75,15 +75,16 @@ I work with different tech stacks for clients around the world.
 
 <p align="center"><img src="./assets/img/experience.svg" alt="Software Engineer at Kaz Software Ltd, Mar 2020 – Present, full-time, remote, Dhaka, Bangladesh: blockchain and full-stack web development. Software Engineer from Mar 2023; Associate Software Engineer Mar 2020 – Mar 2023. Course Instructor at Educative.io, Jan 2023 – Present, contract, remote, Bellevue, WA, USA: courses on Blockchain and Angular. Junior Software Engineer at KnockTech BD, Nov 2019 – Feb 2020, full-time, on-site, Dhaka, Bangladesh: frontend development." width="100%"></p>
 
-<h2 align="center" id="stack"><img src="./assets/img/headings/stack.svg" height="36" alt="Tech Stack"></h2>
+<h2 align="center" id="skills"><img src="./assets/img/headings/skills.svg" height="36" alt="Skills"></h2>
 
 <p align="center">
-<img src="./assets/img/stack/frontend.svg" width="275" alt="Frontend: JavaScript, TypeScript, React, Next.js, Vue, Nuxt, Angular">
-<img src="./assets/img/stack/backend.svg" width="275" alt="Backend: Node.js, Express, NestJS, PHP, Laravel, WordPress, Python, Django, FastAPI">
-<img src="./assets/img/stack/blockchain.svg" width="275" alt="Blockchain: Ethereum, Solidity, Hardhat, Truffle, ethers.js, web3.js">
-<img src="./assets/img/stack/data.svg" width="275" alt="Data: MySQL, PostgreSQL, MongoDB, Redis, Firebase, Supabase">
+<img src="./assets/img/stack/frontend.svg" width="275" alt="Frontend: Angular, React, Vue, JavaScript, TypeScript">
+<img src="./assets/img/stack/backend.svg" width="275" alt="Backend: Next.js, Nuxt.js, Nest.js, Node.js, Express.js, PHP, Laravel, WordPress, Python, Django, Flask, FastAPI, Swagger">
+<img src="./assets/img/stack/database.svg" width="275" alt="Database: MySQL, PostgreSQL, SQLite, MongoDB, GraphQL, Firebase, Supabase">
+<img src="./assets/img/stack/testing.svg" width="275" alt="Testing: Jest, Vitest, Playwright, Cypress">
+<img src="./assets/img/stack/others.svg" width="275" alt="Others: Docker, Kubernetes, Redis, ElasticSearch, Apache, Nginx, Progressive Web App (PWA), Git, GitHub">
 <img src="./assets/img/stack/mobile.svg" width="275" alt="Mobile: React Native, Flutter, Android, iOS">
-<img src="./assets/img/stack/devops.svg" width="275" alt="DevOps: Docker, Kubernetes, Nginx, Git">
+<img src="./assets/img/stack/blockchain.svg" width="833" alt="Blockchain: Solidity, Hardhat, Truffle, ethers.js, web3.js, Chainlink, OpenZeppelin, Ethereum, BNB Chain, Remix IDE">
 </p>
 
 <h2 align="center" id="ai"><img src="./assets/img/headings/ai.svg" height="36" alt="How I Work With AI"></h2>
