@@ -1,41 +1,83 @@
-<img src="./assets/img/banner.png">
+<a href="https://snsakib.com"><img src="./assets/img/banner.png" alt="SN Sakib. AI, Blockchain, Web, Mobile. 7+ years of experience, 15+ clients, 25+ projects." width="100%"></a>
 
-<h1 align="center"> 
- :wave: Hi! I'm <b><i>Sakib</i><b>
-</h1>
-<!-- <h3 align="center">Full-Stack Web Developer @ <a href="https://kaz.com.bd/">Kaz Software Limited</a> </h3> -->
+<h1 align="center">Hi, I'm Sakib 👋</h1>
 
-As a software engineer, I see myself primarily as a problem solver. Whether it involves diving into new technologies or stepping out of my comfort zone, I am always ready to take on the challenge.
+<p align="center">
+I'm a software engineer with <b>7+ years of experience</b>. I develop software applications across
+<b>web development</b>, <b>mobile application development</b>, <b>AI</b> and <b>blockchain</b> technologies.
+I work with different tech stacks for clients around the world.
+</p>
 
-### **Experiences:**
-Over the past 5+ years, I’ve had the privilege of working with diverse teams and renowned organizations such as:
-- World Bank
-- Commonwealth of Learning
-- Robi Axiata Limited
-- Polar Ice Cream Limited etc.
+<p align="center">
+<a href="https://snsakib.com"><img src="https://img.shields.io/badge/Portfolio-1a1b28?style=for-the-badge" alt="Portfolio"></a>
+<a href="mailto:hello@snsakib.com"><img src="https://img.shields.io/badge/Email-1a1b28?style=for-the-badge" alt="Email"></a>
+<a href="https://www.linkedin.com/in/s-n-sakib"><img src="https://img.shields.io/badge/LinkedIn-1a1b28?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://stackoverflow.com/users/9611676"><img src="https://img.shields.io/badge/Stack_Overflow-1a1b28?style=for-the-badge" alt="Stack Overflow"></a>
+<a href="https://twitter.com/syed_n_sakib"><img src="https://img.shields.io/badge/Twitter-1a1b28?style=for-the-badge" alt="Twitter / X"></a>
+</p>
 
-Each project presented unique challenges across different domains.
- 
-I've also shared my expertise as an educator, creating courses on Educative.io focused on Web Development and Blockchain.
- 
-### **Tech Stack:**
-- Web Development: JavaScript, TypeScript, Angular, React, Vue, Next.js, Node.js, PHP, Laravel, WordPress, MySQL, MongoDB
-- Blockchain: Ethereum, Solidity, Hardhat, Truffle, ethers.js, web3.js, IPFS, DeFi
+## 🚀 My Projects
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,js,ts,angular,react,vue,nodejs,nextjs,php,laravel,wordpress,git,mongodb,mysql,solidity,py,r,,)](https://skillicons.dev)
+I have developed **25+ projects** for **15+ clients**. Here are a few notable ones:
 
-### **My Courses:**
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🌏 <a href="https://wsmesuppliersplatform.smef.gov.bd">World Bank &amp; SME Foundation</a></h3>
+<p>Contributed to the development of a marketplace connecting female entrepreneurs in Bangladesh with global buyers, as part of a joint initiative by the World Bank and SME Foundation Bangladesh.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🛒 <a href="https://robishop.com.bd">Robi Shop</a></h3>
+<p>Developed Robi Shop, an e-commerce platform for electronics, home appliances, smartphones, and computers.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🍦 <a href="https://polarbd.com">Polar Ice Cream</a></h3>
+<p>Developed an e-commerce platform for one of the leading ice cream brands in Bangladesh.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🌊 Green Climate Fund &amp; PKSF</h3>
+<p>Contributed to the development of ECCCP-Flood, a climate adaptation project focused on flood-affected communities, featuring project monitoring and automated reporting.</p>
+</td>
+</tr>
+</table>
+
+## 🤖 How I Work with AI
+
+AI is a big part of my workflow now. I usually use models with **stronger reasoning capabilities** for planning and reviewing code. I use the **faster & lighter models** to implement the plan.
+
+<img src="./assets/img/ai-workflow.svg" alt="A loop run once per feature: a stronger reasoning model plans, a faster and lighter model implements, then a stronger reasoning model and I review." width="100%">
+
+I do not build everything in one go. I build **one feature at a time**, so that I can review the code properly.
+
+## 🌱 What I Am Learning
+
+Currently, I am exploring **AI and Machine Learning**, focusing on LLMs, RAG, AI agents, model fine-tuning, and generative AI.
+
+Alongside that, I am learning **Data Science** to better understand and work with data, and **Cybersecurity** to build more secure and resilient AI-powered applications.
+
+<img src="./assets/img/learning.svg" alt="AI and machine learning, data science, and cybersecurity converging into smarter, more secure software." width="100%">
+
+My goal is to bring these disciplines together to build smarter and more secure software solutions.
+
+## 🧰 Tech Stack
+
+| | |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,angular" alt="JavaScript, TypeScript, React, Next.js, Vue, Nuxt.js, Angular" height="40"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,wordpress,py,django,fastapi" alt="Node.js, Express, NestJS, PHP, Laravel, WordPress, Python, Django, FastAPI" height="40"> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,supabase" alt="MySQL, PostgreSQL, MongoDB, Redis, Firebase, Supabase" height="40"> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react,flutter,androidstudio,apple" alt="React Native, Flutter, Android, iOS" height="40"> |
+| **Blockchain** | Ethereum, Solidity, Hardhat, Truffle, ethers.js, web3.js |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git" alt="Docker, Kubernetes, Nginx, Git" height="40"> |
+
+## 🎓 Courses I've Created
+
 - [Mastering State Management with Angular and NgRx](https://www.educative.io/courses/mastering-state-management-with-angular-and-ngrx)
 - [Develop Smart Contract for NFT Marketplace](https://educat.tv/3HcT7Gu)
 - [Build an NFT Marketplace dApp](https://www.educative.io/projects/build-an-nft-marketplace-decentralized-application-dapp)
 
-If you need assistance with **Web Development** or **Blockchain** projects, feel free to reach out via email at [hello@snsakib.com](mailto:hello@snsakib.com)
+## 📬 Let's Talk
 
-### **Socials:**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/s-n-sakib) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/9611676) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/syed_n_sakib)
- 
-<!-- ### **GitHub Stats:**
-![](https://github-readme-stats.vercel.app/api?username=snsakib&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=snsakib&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true&layout=compact) -->
-
-
+Whether you're hiring or have a project in mind, feel free to drop me a message at **[hello@snsakib.com](mailto:hello@snsakib.com)**.
