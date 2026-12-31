@@ -27,7 +27,21 @@ I have developed **25+ projects** for **15+ clients**. Here are a few notable on
 
 ## 🤝 My Clients
 
-<img src="./assets/img/clients.svg" alt="My clients: Polar Ice Cream, Robi Axiata Limited, The World Bank, Commonwealth of Learning, Green Climate Fund, Educative, Deed Poll Department, SME Foundation and Palli Karma-Sahayak Foundation." width="100%">
+<p align="center">
+<a href="https://polarbd.com/"><img src="./assets/img/clients/polar.svg" width="32%" alt="Polar Ice Cream" title="Polar Ice Cream"></a>
+<a href="https://www.robi.com.bd/"><img src="./assets/img/clients/robi.svg" width="32%" alt="Robi Axiata Limited" title="Robi Axiata Limited"></a>
+<a href="https://www.worldbank.org/"><img src="./assets/img/clients/world-bank.svg" width="32%" alt="The World Bank" title="The World Bank"></a>
+</p>
+<p align="center">
+<a href="https://col.org"><img src="./assets/img/clients/col.svg" width="32%" alt="Commonwealth of Learning" title="Commonwealth of Learning"></a>
+<a href="https://www.greenclimate.fund/"><img src="./assets/img/clients/gcf.svg" width="32%" alt="Green Climate Fund" title="Green Climate Fund"></a>
+<a href="https://educative.io/"><img src="./assets/img/clients/educative.svg" width="32%" alt="Educative" title="Educative"></a>
+</p>
+<p align="center">
+<a href="https://deedpolldepartment.co.uk/"><img src="./assets/img/clients/dpd.svg" width="32%" alt="Deed Poll Department" title="Deed Poll Department"></a>
+<a href="https://wsmesuppliersplatform.smef.gov.bd/"><img src="./assets/img/clients/smef.svg" width="32%" alt="SME Foundation" title="SME Foundation"></a>
+<a href="https://pksf.org.bd/"><img src="./assets/img/clients/pksf.svg" width="32%" alt="Palli Karma-Sahayak Foundation" title="Palli Karma-Sahayak Foundation"></a>
+</p>
 
 ## 🤖 How I Work with AI
 
