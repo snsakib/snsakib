@@ -8,40 +8,22 @@ I'm a software engineer with <b>7+ years of experience</b>. I develop software a
 I work with different tech stacks for clients around the world.
 </p>
 
-<p align="center">
-<a href="https://snsakib.com"><img src="https://img.shields.io/badge/Portfolio-1a1b28?style=for-the-badge" alt="Portfolio"></a>
-<a href="mailto:hello@snsakib.com"><img src="https://img.shields.io/badge/Email-1a1b28?style=for-the-badge" alt="Email"></a>
-<a href="https://www.linkedin.com/in/s-n-sakib"><img src="https://img.shields.io/badge/LinkedIn-1a1b28?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://stackoverflow.com/users/9611676"><img src="https://img.shields.io/badge/Stack_Overflow-1a1b28?style=for-the-badge" alt="Stack Overflow"></a>
-<a href="https://twitter.com/syed_n_sakib"><img src="https://img.shields.io/badge/Twitter-1a1b28?style=for-the-badge" alt="Twitter / X"></a>
-</p>
-
 ## 🚀 My Projects
 
 I have developed **25+ projects** for **15+ clients**. Here are a few notable ones:
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🌏 <a href="https://wsmesuppliersplatform.smef.gov.bd">World Bank &amp; SME Foundation</a></h3>
-<p>Contributed to the development of a marketplace connecting female entrepreneurs in Bangladesh with global buyers, as part of a joint initiative by the World Bank and SME Foundation Bangladesh.</p>
-</td>
-<td width="50%" valign="top">
-<h3>🛒 <a href="https://robishop.com.bd">Robi Shop</a></h3>
-<p>Developed Robi Shop, an e-commerce platform for electronics, home appliances, smartphones, and computers.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🍦 <a href="https://polarbd.com">Polar Ice Cream</a></h3>
-<p>Developed an e-commerce platform for one of the leading ice cream brands in Bangladesh.</p>
-</td>
-<td width="50%" valign="top">
-<h3>🌊 Green Climate Fund &amp; PKSF</h3>
-<p>Contributed to the development of ECCCP-Flood, a climate adaptation project focused on flood-affected communities, featuring project monitoring and automated reporting.</p>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://www.snsakib.com/projects/world-bank-sme-foundation"><img src="./assets/img/projects/world-bank-sme-foundation.webp" width="49%" alt="World Bank &amp; SME Foundation: A marketplace connecting female entrepreneurs in Bangladesh with global consumers. Built with Laravel 8, Vue 2, MySQL."></a>
+<a href="https://www.snsakib.com/projects/robi-shop"><img src="./assets/img/projects/robi-shop.webp" width="49%" alt="Robi Shop: An e-commerce platform for Robi Axiata Limited. Built with Node.js, Vue 2, MySQL."></a>
+</p>
+<p align="center">
+<a href="https://www.snsakib.com/projects/polar"><img src="./assets/img/projects/polar.webp" width="49%" alt="Polar Ice Cream: An e-commerce platform for Polar Ice Cream. Built with WordPress, WooCommerce."></a>
+<a href="https://www.snsakib.com/projects/gcf-pksf"><img src="./assets/img/projects/gcf-pksf.webp" width="49%" alt="Green Climate Fund (GCF) &amp; Palli Karma-Sahayak Foundation (PKSF): A project management platform for efficient climate adaptation planning. Built with Laravel 9, MySQL."></a>
+</p>
+<p align="center">
+<a href="https://www.snsakib.com/projects/yapit"><img src="./assets/img/projects/yapit.webp" width="49%" alt="Yapit: A unified platform where social networking, e-commerce, crypto, and earnings come together. Built with Nuxt 3, Solidity, Laravel 10."></a>
+<a href="https://www.snsakib.com/projects/yapit-crypto-wallet"><img src="./assets/img/projects/yapit-crypto-wallet.webp" width="49%" alt="Yapit Crypto Wallet: Users can manage, swap, and earn crypto tokens through the platform. Built with Next.js 16, Node.js, Laravel 12."></a>
+</p>
 
 ## 🤖 How I Work with AI
 
